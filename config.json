@@ -1,0 +1,62 @@
+{
+  "postcode": "",
+  "radius_miles": 25,
+  "ntfy_topic": "",
+  "min_roi": 30,
+  "min_profit": 8,
+  "sell_fee_pct": 12.9,
+  "sell_fixed_fee": 0.4,
+  "sell_postage": 4.0,
+  "assume_postage_in": 3.5,
+  "ending_within_hours": 12,
+  "max_alerts_per_run": 5,
+  "watchlist": [
+    {
+      "name": "Nike Air Max 1",
+      "query": "nike air max 1",
+      "ref_price": 75,
+      "extra_in": 0.5,
+      "exclude": [
+        "kids",
+        "infant",
+        "toddler",
+        "junior"
+      ],
+      "must_have": [],
+      "typo_extra": {
+        "max": [
+          "mx",
+          "maxx",
+          "amx"
+        ]
+      },
+      "strategies": [
+        "bin",
+        "auction",
+        "typo",
+        "offer",
+        "local",
+        "lot"
+      ]
+    },
+    {
+      "name": "Pokemon booster box",
+      "query": "pokemon booster box sealed",
+      "ref_price": 110,
+      "extra_in": 1.0,
+      "exclude": [
+        "empty",
+        "opened",
+        "proxy",
+        "custom"
+      ],
+      "must_have": [],
+      "strategies": [
+        "bin",
+        "auction",
+        "typo",
+        "offer"
+      ]
+    }
+  ]
+}
